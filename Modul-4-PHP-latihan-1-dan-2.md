@@ -1,3 +1,4 @@
+ASSALAMUALAIKUM WR.WB
 Baikla pada pertemuan kali ini kita membahas materi Modul 4 PHP Latihan 1 dan 2.
 
 Pertama kita lihat soal Nomor satu.
@@ -43,3 +44,5 @@ seperti ini localhost/test/formmhs.html
 setelah muncul output seperti di atas langsung saja kita lengkapi isinya dan klik kirim dan akan menghasilkan output dari file php yang mana itu dari hasil HTMLnya
 ![php4](https://user-images.githubusercontent.com/62327341/84594282-66600280-ae7b-11ea-84bc-6ef6b4a7422d.png)
 
+SEKIAN LAPORAN DARI SAYA KURANG LEBIHNYA MONOH MAAF LAHIR DAN BATIN 
+WASSALAMUALAIKUM WR.WB
