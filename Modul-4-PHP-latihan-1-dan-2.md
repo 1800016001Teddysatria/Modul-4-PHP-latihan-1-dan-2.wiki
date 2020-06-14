@@ -1,4 +1,4 @@
-Baikla pada pertemuan kita membahas materi Modul 4 PHP Latihan dan 2
+Baikla pada pertemuan kali ini kita membahas materi Modul 4 PHP Latihan 1 dan 2.
 Pertama kita lihat soal Nomor satu
 ![php 5](https://user-images.githubusercontent.com/62327341/84594271-5f38f480-ae7b-11ea-9711-0ab33e1b18ff.png)
 Pertama kita buat index HTMLnya untuk soal pertama ini
