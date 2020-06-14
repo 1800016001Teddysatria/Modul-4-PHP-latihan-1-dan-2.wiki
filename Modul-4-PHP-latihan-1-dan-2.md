@@ -40,3 +40,6 @@ dengan cara memanggilnya localhost/nama folder/(nama file htmlnya)
 seperti ini localhost/test/formmhs.html
 ![php3](https://user-images.githubusercontent.com/62327341/84594278-63fda880-ae7b-11ea-8468-a209c69bc629.png)
 
+setelah muncul output seperti di atas langsung saja kita lengkapi isinya dan klik kirim dan akan menghasilkan output dari file php yang mana itu dari hasil HTMLnya
+![php4](https://user-images.githubusercontent.com/62327341/84594282-66600280-ae7b-11ea-84bc-6ef6b4a7422d.png)
+
