@@ -30,6 +30,13 @@ setelah itu kita coba panggil dengan localhost/test.
 sehingga menghasilkan output seperti di bawah ini
 ![php1](https://user-images.githubusercontent.com/62327341/84594274-6102b800-ae7b-11ea-9b14-27f4c99cdab5.png)
 
-Setelah itu kita lengkapi isi hasil output tersebut kemudian klik kirim dan akan menghasilkan output seperti ini
+Setelah itu kita lengkapi isi hasil output tersebut kemudian klik kirim dan akan menghasilkan output seperti ini yang mana ini dari tabel PHP.
+
 ![php2](https://user-images.githubusercontent.com/62327341/84594275-6233e500-ae7b-11ea-8514-47ed9647f83d.png)
+
+Sekarang Kita Coba panggil Soal nomor dua
+dengan cara memanggilnya localhost/nama folder/(nama file htmlnya) 
+
+seperti ini localhost/test/formmhs.html
+![php3](https://user-images.githubusercontent.com/62327341/84594278-63fda880-ae7b-11ea-8468-a209c69bc629.png)
 
